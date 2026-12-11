@@ -4,8 +4,9 @@ topic: Security
 owner: Research Computing
 redirect_from:
   - /Knowledge_Base/UCR_Data_Security_Plans.html
-reviewed: 2026-10-29
+reviewed: 2026-12-11
 review_notes:
+  - "Chuck 2026-12-11: updated P3/P4 Ursa Major option to note that small, bounded P3 or P4 projects may be eligible for a predefined campus-supported Tier 1 allocation after review, while larger or ongoing projects require Tier 2 recharge."
   - "Chuck 2026-10-29: added a Who does what section. The PI is responsible for completing, maintaining and submitting the DSP; RC writes the technical sections and facilitates; ISO reviews and approves. Same wording applied to KB014, KB015, the enclave service page, the security page and the help page."
   - "2026-10-22: P3/P4 section now says the ISO approves the environment in the DSP before data is stored, adds export-control review, and notes classified data is not supported."
   - "Chuck 2026-10-04: DSP template current; CHASS server room option removed (no longer offered)."
@@ -67,10 +68,10 @@ The DUA and the data classification decide which environment is appropriate. Sta
 
 For sensitive research data classified as P3 or P4 without federal NIST SP 800-171 or CMMC requirements, the environment is decided in review: the Information Security Office must approve the design in the project's data security plan before any P3 or P4 data is stored. Export-controlled data also needs review by the Office of Research Integrity, and US classified data is not supported. One option that may be approved:
 
-*   **Google Cloud (Ursa Major, Tier 2 recharge)**
+*   **Google Cloud (Ursa Major)**
     *   **Availability:** UCR researchers.
     *   **Description:** a dedicated project in the Ursa Major Google Cloud organization, isolated from other projects, configured to the controls in the DSP. It does not include the additional monitoring and audit logging of the secure research enclave.
-    *   **Cost:** recharged to a lab funding source (COA) under an MOU. See [KB005](../kb005-ursa-major-service-tiers/) and [KB007](../kb007-tier2-recharge-workflow/).
+    *   **Cost:** small, bounded P3 or P4 research projects may be eligible for a predefined campus-supported Tier 1 allocation after review, depending on scope and continued campus funding (work stops when the budget cap is reached). Larger or ongoing P3 or P4 projects are recharged to a lab funding source (COA) under a Tier 2 MOU. See [KB005](../kb005-ursa-major-service-tiers/) and [KB007](../kb007-tier2-recharge-workflow/).
 
 
 Clinical data and HIPAA applications follow a different path. See [KB006: Clinical and HIPAA applications](../kb006-som-clinical-apps/).

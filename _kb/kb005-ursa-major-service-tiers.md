@@ -3,7 +3,7 @@ title: "Ursa Major service tiers"
 kb_id: KB005
 topic: Cloud
 audience: "PIs, researchers and lab managers"
-reviewed: 2026-10-19
+reviewed: 2026-12-11
 owner: Research Computing
 redirect_from:
   - /Knowledge_Base/KB005_Ursa_Major_Service_Tiers.html
@@ -15,7 +15,7 @@ Projects set up before October 2026 may still be arranged under the earlier tier
 
 ## Tier 1: Campus-supported (no recharge to the lab under current terms)
 
-**Purpose:** support research that campus systems cannot easily serve, in three areas. Tier 1 resources carry no recharge to the lab under current terms, within limits and subject to eligibility. Research Computing sets each Tier 1 project's limit as a budget, and work stops when it is reached (see [project budgets](../ursa-major-project-budget/)). They depend on continued campus funding and can change.
+**Purpose:** support research that campus systems cannot easily serve, in four areas. Tier 1 resources carry no recharge to the lab under current terms, within limits and subject to eligibility. Research Computing sets each Tier 1 project's limit as a budget, and work stops when it is reached (see [project budgets](../ursa-major-project-budget/)). They depend on continued campus funding and can change.
 
 ### 1. AI model access for research
 
@@ -32,6 +32,10 @@ Tier 1 hardware is for P1 and P2 data (public and internal). For P3 or P4 data, 
 ### 3. Archive storage
 
 Google Cloud Storage archive classes (such as Coldline) for data you need to keep but rarely read. See [Cloud archive](../../services/cloud-archive/) and [KB012: Using Ursa Major archive storage](../kb012-migrating-data-to-archive/). Reading data back can carry retrieval charges.
+
+### 4. Small, bounded P3 and P4 projects
+
+Small, well-scoped P3 or P4 research projects (without federal NIST SP 800-171 or CMMC requirements) may be eligible for a dedicated Ursa Major project with a predefined Tier 1 budget allocation once the Information Security Office approves the project's [data security plan](../ucr-data-security-plans/). Eligibility depends on scope review and continued campus funding, and work stops when the budget limit is reached. Larger or ongoing P3 or P4 projects require Tier 2 recharge.
 
 ## Tier 2: Recharge
 
