@@ -6,7 +6,7 @@ status: By review
 tags: [Cloud, AI access, Exotic hardware, Archive]
 data_levels: P1-P2 by default
 owner: "Research Computing"
-reviewed: 2026-10-19
+reviewed: 2026-12-11
 governed_by: "Ursa Major guidelines"
 governed_url_rel: /kb/ursa-major-guidelines/
 redirect_from:
@@ -41,10 +41,11 @@ Ursa Major is UCR's research program on Google Cloud, run by Research Computing 
 
 Requests are reviewed against current campus resources, funding and research priorities. Resources fall into tiers:
 
-- **Tier 1, campus-supported.** Three things, with no recharge to the lab under current terms, within limits and subject to eligibility:
+- **Tier 1, campus-supported.** Areas offered with no recharge to the lab under current terms, within limits and subject to eligibility:
   - **AI model access** for research and programming, through a service Research Computing manages, with a per-lab allowance;
   - **exotic hardware** not available on the HPCC, such as TPUs or Arm processors, through a Research Computing HPC cluster in Google Cloud, within limits set per project, starting with a consultation (P1 and P2 data; ask us first about anything more sensitive);
-  - **archive storage** in Google Cloud archive classes.
+  - **archive storage** in Google Cloud archive classes;
+  - **small, bounded P3 or P4 projects** (without NIST SP 800-171 or CMMC requirements) in a dedicated project with an ISO-approved [data security plan]({{ '/kb/ucr-data-security-plans/' | relative_url }}) and a predefined budget limit, subject to scope review and continued campus funding (larger or ongoing P3/P4 projects require Tier 2 recharge).
 - **Tier 2, recharge.** All other cloud work, including VMs, GKE, Cloud SQL, BigQuery, Standard storage, GPUs and marketplace models, billed to a lab funding source through ITS.
 - **Tier 3, dedicated agreements.** Very large or multi-year projects may need their own contract with the provider, with ITS oversight.
 
